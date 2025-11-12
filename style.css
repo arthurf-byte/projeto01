@@ -1,0 +1,64 @@
+/* Fundo da imagem */
+body {
+  background-image: url('imagemfundo2.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+/* Cartão com efeito glassmorphism */
+.glassmorphism-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  max-width: 450px;
+  width: 90%;
+}
+
+/* Inputs */
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.form-control:focus {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Checkbox */
+.form-check-input:checked {
+  background-color: #fff !important;
+  border-color: #fff !important;
+}
+
+.form-check-input:focus {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Ícones */
+.input-group-text {
+  color: #fff !important;
+}
+
+/* Botão de fechar branco */
+.btn-close-white {
+  filter: invert(1);
+}
+
+/* Navbar centralizada */
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .navbar-nav {
+    width: auto;
+  }
+}
